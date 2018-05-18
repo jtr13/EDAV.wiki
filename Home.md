@@ -1,0 +1,1 @@
+Does home page act differently?
