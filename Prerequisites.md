@@ -35,5 +35,7 @@ Learning R RStudio webinar
 
 R Markdown course
 
+Learning R file: incorporate it into this prereq
+
 OTHER
 Sticker Examples
