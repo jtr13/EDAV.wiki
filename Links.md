@@ -1,3 +1,3 @@
 ### Data Cleaning
 
-https://medium.com/the-data-intelligence-connection/datasets-for-data-cleaning-practice-f01774a62f26
+https://makingnoiseandhearingthings.com/2018/04/19/datasets-for-data-cleaning-practice/
