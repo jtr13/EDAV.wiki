@@ -1,1 +1,1 @@
-<a href="https://jtr13.github.io/EDAV/"><img src="https://jtr13.github.io/EDAV/docs/images/icons/edav_resource_small.png"></a>
+<a href="https://jtr13.github.io/EDAV/"><img src="http://edav.info/images/icons/edav_resource_small.png"></a>
